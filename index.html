@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cấu Trúc Bài Thi QDA 2026 – Đánh Giá Năng Lực Quân Đội</title>
+  <meta name="description" content="Tài liệu hướng dẫn toàn diện về kỳ thi Đánh giá Năng lực QDA 2026 do Bộ Quốc phòng tổ chức. Cấu trúc đề thi, mục đích, thời gian, địa điểm và dạng thức bài thi chi tiết."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg-primary: #060810;
+      --bg-secondary: #090c17;
+      --bg-card: #0c1020;
+      --bg-card-hover: #111828;
+      --border: rgba(220, 38, 38, 0.12);
+      --border-bright: rgba(220, 38, 38, 0.35);
+      --accent-red: #ef4444;
+      --accent-crimson: #dc2626;
+      --accent-gold: #f59e0b;
+      --accent-amber: #fbbf24;
+      --accent-green: #22c55e;
+      --accent-blue: #3b82f6;
+      --accent-orange: #f97316;
+      --accent-pink: #ec4899;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #475569;
+      --glow-red: rgba(220, 38, 38, 0.15);
+      --glow-gold: rgba(245, 158, 11, 0.12);
+      --gradient-hero: linear-gradient(135deg, #060810 0%, #100810 40%, #0a0c18 100%);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg-primary); color: var(--text-primary); min-height: 100vh; overflow-x: hidden; }
+    body::before {
+      content: ''; position: fixed; inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 8% 12%, rgba(220,38,38,0.6) 0%, transparent 100%),
+        radial-gradient(1px 1px at 22% 38%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 48% 8%, rgba(245,158,11,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 68% 58%, rgba(220,38,38,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 83% 22%, rgba(255,255,255,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 38% 78%, rgba(245,158,11,0.35) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 90% 72%, rgba(220,38,38,0.45) 0%, transparent 100%),
+        radial-gradient(1px 1px at 13% 67%, rgba(255,255,255,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 58% 42%, rgba(245,158,11,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 75% 86%, rgba(255,255,255,0.2) 0%, transparent 100%);
+      pointer-events: none; z-index: 0;
+    }
+    .top-nav { position: sticky; top: 0; z-index: 100; background: rgba(6,8,16,0.94); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); padding: 0.75rem 2rem; display: flex; align-items: center; gap: 1rem; overflow-x: auto; }
+    .top-nav a { text-decoration: none; color: var(--text-muted); font-size: 0.8rem; font-weight: 600; white-space: nowrap; padding: 0.3rem 0.6rem; border-radius: 6px; transition: all 0.2s; }
+    .top-nav a:hover { color: var(--accent-red); background: rgba(220,38,38,0.07); }
+    .top-nav .nav-logo { font-weight: 900; color: var(--accent-red); font-size: 0.9rem; margin-right: 0.5rem; letter-spacing: 0.02em; }
+    .top-nav .sep { width: 1px; height: 16px; background: var(--border); flex-shrink: 0; }
+    .hero { position: relative; background: var(--gradient-hero); padding: 5rem 2rem 4rem; text-align: center; overflow: hidden; border-bottom: 1px solid var(--border); }
+    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(220,38,38,0.12) 0%, transparent 70%), radial-gradient(ellipse 40% 30% at 20% 100%, rgba(245,158,11,0.07) 0%, transparent 70%); pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -2px; left: 50%; transform: translateX(-50%); width: 60%; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-red), transparent); }
+    .hero-emblem { width: 80px; height: 80px; margin: 0 auto 1.5rem; background: radial-gradient(circle, rgba(220,38,38,0.15) 0%, transparent 70%); border: 1.5px solid rgba(220,38,38,0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; box-shadow: 0 0 30px rgba(220,38,38,0.2); animation: pulse-glow 3s ease-in-out infinite; }
+    @keyframes pulse-glow { 0%, 100% { box-shadow: 0 0 20px rgba(220,38,38,0.2); } 50% { box-shadow: 0 0 40px rgba(220,38,38,0.4); } }
+    .badge { display: inline-flex; align-items: center; gap: 0.4rem; background: rgba(220,38,38,0.08); border: 1px solid rgba(220,38,38,0.25); border-radius: 100px; padding: 0.35rem 1rem; font-size: 0.75rem; font-weight: 600; color: var(--accent-red); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.25rem; }
+    h1.hero-title { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900; line-height: 1.1; margin-bottom: 0.75rem; background: linear-gradient(135deg, #f1f5f9 0%, var(--accent-red) 50%, var(--accent-gold) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-sub { font-size: 1rem; color: var(--text-secondary); max-width: 640px; margin: 0 auto 2.5rem; line-height: 1.75; }
+    .stats-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+    .stat-chip { display: flex; align-items: center; gap: 0.6rem; background: rgba(12,16,32,0.85); border: 1px solid var(--border); border-radius: 12px; padding: 0.75rem 1.25rem; backdrop-filter: blur(12px); transition: border-color 0.3s, transform 0.3s; }
+    .stat-chip:hover { border-color: var(--border-bright); transform: translateY(-2px); }
+    .stat-chip .icon { font-size: 1.4rem; }
+    .stat-chip .label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .stat-chip .value { font-size: 1.15rem; font-weight: 800; color: var(--accent-gold); font-family: 'JetBrains Mono', monospace; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; position: relative; z-index: 1; }
+    .main-content { padding: 3rem 0 5rem; }
+    .section-wrapper { margin-bottom: 3.5rem; animation: fadeInUp 0.5s ease both; }
+    .section-wrapper:nth-child(1){animation-delay:.05s} .section-wrapper:nth-child(2){animation-delay:.1s} .section-wrapper:nth-child(3){animation-delay:.15s} .section-wrapper:nth-child(4){animation-delay:.2s} .section-wrapper:nth-child(5){animation-delay:.25s} .section-wrapper:nth-child(6){animation-delay:.3s} .section-wrapper:nth-child(7){animation-delay:.35s} .section-wrapper:nth-child(8){animation-delay:.4s} .section-wrapper:nth-child(9){animation-delay:.45s}
+    @keyframes fadeInUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+    .section-title { display: flex; align-items: center; gap: 0.75rem; font-size: 1.5rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); position: relative; }
+    .section-title::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 80px; height: 2px; background: linear-gradient(90deg, var(--accent-red), transparent); border-radius: 2px; }
+    .section-icon { font-size: 1.6rem; }
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+    .info-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; transition: all 0.3s; position: relative; overflow: hidden; }
+    .info-card::before { content: ''; position: absolute; top: 0; right: 0; width: 80px; height: 80px; background: var(--card-glow, var(--glow-red)); border-radius: 50%; transform: translate(30%,-30%); pointer-events: none; }
+    .info-card:hover { border-color: var(--border-bright); transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.4); }
+    .info-card .card-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+    .info-card .card-title { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); margin-bottom: 0.3rem; }
+    .info-card .card-value { font-size: 1.25rem; font-weight: 800; font-family: 'JetBrains Mono', monospace; color: var(--text-primary); }
+    .info-card .card-sub { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.2rem; line-height: 1.45; }
+    .part-header { display: flex; align-items: stretch; gap: 1.5rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; padding: 1.75rem; margin-bottom: 1.5rem; position: relative; overflow: hidden; transition: border-color 0.3s; }
+    .part-header:hover { border-color: var(--border-bright); }
+    .part-header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--part-gradient); }
+    .part-accent { width: 4px; border-radius: 4px; background: var(--part-gradient); flex-shrink: 0; }
+    .part-body { flex: 1; }
+    .part-body h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.4rem; color: var(--text-primary); }
+    .part-body p { color: var(--text-muted); font-size: 0.85rem; line-height: 1.6; }
+    .part-meta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
+    .meta-tag { display: inline-flex; align-items: center; gap: 0.3rem; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 8px; padding: 0.3rem 0.7rem; font-size: 0.78rem; color: var(--text-secondary); font-family: 'JetBrains Mono', monospace; }
+    .quant-part { --part-gradient: linear-gradient(90deg, #ef4444, #dc2626); }
+    .qual-part  { --part-gradient: linear-gradient(90deg, #f59e0b, #d97706); }
+    .sci-part   { --part-gradient: linear-gradient(90deg, #22c55e, #16a34a); }
+    .eng-part   { --part-gradient: linear-gradient(90deg, #3b82f6, #2563eb); }
+    .data-table-wrap { overflow-x: auto; margin-bottom: 1.25rem; border-radius: 14px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+    thead tr { background: rgba(220,38,38,0.06); }
+    th { padding: 0.8rem 1rem; text-align: left; font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent-red); border-bottom: 1px solid var(--border); white-space: nowrap; }
+    td { padding: 0.75rem 1rem; color: var(--text-secondary); border-bottom: 1px solid rgba(220,38,38,0.06); transition: background 0.2s; }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: rgba(220,38,38,0.04); }
+    td.highlight, th.center { text-align: center; }
+    td.highlight { color: var(--accent-gold); font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+    tr.total td { background: rgba(220,38,38,0.05); font-weight: 700; color: var(--text-primary); }
+    .lvl1 { color: var(--accent-green); }
+    .lvl2 { color: var(--accent-gold); }
+    .lvl3 { color: var(--accent-red); }
+    .diff-chart { display: flex; gap: 0; align-items: stretch; height: 48px; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); margin-bottom: 0.75rem; }
+    .diff-bar { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 0.15rem; font-size: 0.7rem; font-weight: 700; transition: filter 0.3s; }
+    .diff-bar:hover { filter: brightness(1.2); }
+    .diff-bar span { font-family: 'JetBrains Mono', monospace; }
+    .diff-bar.lv1 { background: rgba(34,197,94,0.18); color: var(--accent-green); flex: 20; border-right: 1px solid var(--border); }
+    .diff-bar.lv2 { background: rgba(245,158,11,0.12); color: var(--accent-gold); flex: 60; border-right: 1px solid var(--border); }
+    .diff-bar.lv3 { background: rgba(220,38,38,0.15); color: var(--accent-red); flex: 20; }
+    .ability-bar-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.6rem; }
+    .ability-label { font-size: 0.78rem; color: var(--text-secondary); width: 250px; flex-shrink: 0; line-height: 1.3; }
+    .ability-track { flex: 1; height: 8px; background: rgba(255,255,255,0.05); border-radius: 100px; overflow: hidden; }
+    .ability-fill { height: 100%; border-radius: 100px; background: linear-gradient(90deg, var(--accent-red), var(--accent-gold)); transition: width 1s ease; }
+    .ability-count { font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--accent-gold); width: 30px; text-align: right; flex-shrink: 0; }
+    .overview-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; margin-bottom: 2rem; }
+    .overview-card .ov-header { background: rgba(220,38,38,0.06); padding: 1rem 1.5rem; display: flex; align-items: center; gap: 0.6rem; font-size: 0.85rem; font-weight: 700; color: var(--accent-red); letter-spacing: 0.05em; text-transform: uppercase; border-bottom: 1px solid var(--border); }
+    .callout { background: linear-gradient(135deg, rgba(220,38,38,0.05) 0%, rgba(245,158,11,0.05) 100%); border: 1px solid rgba(220,38,38,0.2); border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; font-size: 0.875rem; color: var(--text-secondary); line-height: 1.7; }
+    .callout strong { color: var(--accent-red); }
+    .callout.gold { background: linear-gradient(135deg, rgba(245,158,11,0.06) 0%, rgba(251,191,36,0.06) 100%); border-color: rgba(245,158,11,0.25); }
+    .callout.gold strong { color: var(--accent-gold); }
+    .callout.green { background: linear-gradient(135deg, rgba(34,197,94,0.05) 0%, rgba(22,163,74,0.05) 100%); border-color: rgba(34,197,94,0.2); }
+    .callout.green strong { color: var(--accent-green); }
+    .tab-nav { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; overflow-x: auto; padding-bottom: 0.25rem; }
+    .tab-btn { background: transparent; border: 1px solid var(--border); border-radius: 10px; padding: 0.5rem 1rem; font-size: 0.82rem; font-weight: 600; color: var(--text-muted); cursor: pointer; white-space: nowrap; transition: all 0.25s; font-family: 'Inter', sans-serif; }
+    .tab-btn:hover { border-color: var(--border-bright); color: var(--text-secondary); }
+    .tab-btn.active { background: rgba(220,38,38,0.1); border-color: rgba(220,38,38,0.4); color: var(--accent-red); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .topic-grid { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
+    .topic-pill { display: inline-flex; align-items: center; gap: 0.45rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 100px; padding: 0.45rem 1rem; font-size: 0.82rem; color: var(--text-secondary); transition: all 0.25s; cursor: default; }
+    .topic-pill:hover { border-color: var(--border-bright); color: var(--accent-red); background: rgba(220,38,38,0.05); }
+    .topic-pill .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--dot-color, var(--accent-red)); flex-shrink: 0; }
+    .rules-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
+    .rule-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; transition: all 0.3s; }
+    .rule-card:hover { border-color: var(--border-bright); transform: translateY(-2px); }
+    .rule-title { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem; }
+    .rule-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.6; }
+    .rule-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .bullet-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .bullet-list li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.875rem; color: var(--text-secondary); line-height: 1.55; }
+    .bullet-list li::before { content: '▸'; color: var(--accent-red); flex-shrink: 0; margin-top: 0.05rem; }
+    .venue-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+    .venue-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; transition: all 0.3s; position: relative; overflow: hidden; }
+    .venue-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--venue-color, var(--accent-red)); }
+    .venue-card:hover { border-color: var(--border-bright); transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.4); }
+    .venue-region { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; border-radius: 6px; padding: 0.2rem 0.6rem; margin-bottom: 0.75rem; }
+    .venue-name { font-size: 1rem; font-weight: 800; color: var(--text-primary); margin-bottom: 0.4rem; }
+    .venue-addr { font-size: 0.8rem; color: var(--text-muted); line-height: 1.5; }
+    .timeline { position: relative; padding-left: 2rem; }
+    .timeline::before { content: ''; position: absolute; left: 0.5rem; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, var(--accent-red), var(--accent-gold)); border-radius: 2px; }
+    .tl-item { position: relative; margin-bottom: 1.5rem; }
+    .tl-dot { position: absolute; left: -1.625rem; top: 0.35rem; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-red); border: 2px solid var(--bg-primary); box-shadow: 0 0 8px rgba(220,38,38,0.6); }
+    .tl-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent-gold); margin-bottom: 0.2rem; font-family: 'JetBrains Mono', monospace; }
+    .tl-title { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.2rem; }
+    .tl-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.5; }
+    .score-band-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; }
+    .score-label { font-size: 0.78rem; color: var(--text-secondary); width: 160px; flex-shrink: 0; }
+    .score-track { flex: 1; height: 10px; background: rgba(255,255,255,0.05); border-radius: 100px; overflow: hidden; }
+    .score-fill { height: 100%; border-radius: 100px; }
+    .score-val { font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--accent-gold); width: 40px; text-align: right; flex-shrink: 0; }
+    footer { background: var(--bg-secondary); border-top: 1px solid var(--border); padding: 2rem; text-align: center; font-size: 0.8rem; color: var(--text-muted); }
+    footer strong { color: var(--accent-red); }
+    ::-webkit-scrollbar{width:6px;height:6px} ::-webkit-scrollbar-track{background:transparent} ::-webkit-scrollbar-thumb{background:rgba(220,38,38,0.2);border-radius:6px} ::-webkit-scrollbar-thumb:hover{background:rgba(220,38,38,0.4)}
+    @media(max-width:640px){ .info-grid{grid-template-columns:1fr 1fr} .rules-grid,.venue-grid{grid-template-columns:1fr} h1.hero-title{font-size:1.8rem} .ability-label{width:150px;font-size:0.72rem} }
+  </style>
+</head>
+<body>
+
+<nav class="top-nav">
+  <span class="nav-logo">⭐ QDA 2026</span>
+  <div class="sep"></div>
+  <a href="#overview">Tổng quan</a>
+  <a href="#purpose">Mục đích</a>
+  <a href="#eligibility">Đối tượng</a>
+  <a href="#venue">Địa điểm</a>
+  <a href="#timeline">Lịch thi</a>
+  <a href="#quant">Tư duy Định lượng</a>
+  <a href="#qual">Tư duy Định tính</a>
+  <a href="#sci">Khoa học</a>
+  <a href="#english">Tiếng Anh</a>
+  <a href="#scoring">Tính điểm</a>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-emblem">⭐</div>
+    <div class="badge">🎖️ Bộ Quốc Phòng · QDA 2026 · Chính thức</div>
+    <h1 class="hero-title">Kỳ Thi Đánh Giá<br/>Năng Lực QDA 2026</h1>
+    <p class="hero-sub">Kỳ thi đánh giá năng lực phục vụ tuyển sinh đại học, cao đẳng vào khối các trường Quân đội – do Bộ Quốc phòng tổ chức lần đầu tiên năm 2026. Thi hoàn toàn trên máy tính tại 3 hội đồng thi tập trung trên cả nước.</p>
+    <div class="stats-row">
+      <div class="stat-chip"><span class="icon">⏱️</span><div><div class="label">Tổng thời gian</div><div class="value">195 phút</div></div></div>
+      <div class="stat-chip"><span class="icon">📋</span><div><div class="label">Tổng số câu</div><div class="value">150 câu</div></div></div>
+      <div class="stat-chip"><span class="icon">🏆</span><div><div class="label">Thang điểm</div><div class="value">150 điểm</div></div></div>
+      <div class="stat-chip"><span class="icon">📚</span><div><div class="label">Số phần thi</div><div class="value">3 phần</div></div></div>
+      <div class="stat-chip"><span class="icon">💻</span><div><div class="label">Hình thức</div><div class="value">Trên máy tính</div></div></div>
+    </div>
+  </div>
+</header>
+
+<main class="container main-content">
+
+  <!-- TỔNG QUAN -->
+  <section class="section-wrapper" id="overview">
+    <h2 class="section-title"><span class="section-icon">🗂️</span> Tổng Quan Cấu Trúc Bài Thi</h2>
+    <div class="overview-card">
+      <div class="ov-header">⭐ Bảng cấu trúc toàn bài – 3 phần thi (QDA 2026)</div>
+      <div class="data-table-wrap" style="border:none;border-radius:0;">
+        <table>
+          <thead><tr><th>Phần thi</th><th>Mã bài</th><th class="center">⏱ Thời gian</th><th class="center">📋 Số câu</th><th class="center">🏆 Điểm</th><th>Hình thức</th></tr></thead>
+          <tbody>
+            <tr><td>🧮 <strong>Phần I – Tư duy Định lượng</strong><br/><small style="color:var(--text-muted)">Toán học &amp; Xử lý số liệu</small></td><td style="font-family:monospace;color:var(--accent-gold)">—</td><td class="highlight">80 phút</td><td class="highlight">50</td><td class="highlight">50</td><td style="color:var(--text-muted)">35 TN + 15 điền đáp án</td></tr>
+            <tr><td>📖 <strong>Phần II – Tư duy Định tính</strong><br/><small style="color:var(--text-muted)">Văn học – Ngôn ngữ</small></td><td style="font-family:monospace;color:var(--accent-gold)">—</td><td class="highlight">55 phút</td><td class="highlight">50</td><td class="highlight">50</td><td style="color:var(--text-muted)">25 câu đơn + 5 chùm×5</td></tr>
+            <tr><td>🔬 <strong>Phần III – Khoa học</strong> hoặc 🌐 <strong>Tiếng Anh</strong><br/><small style="color:var(--text-muted)">Thí sinh chọn 1 trong 2</small></td><td style="font-family:monospace;color:var(--accent-gold)">QĐ01–05</td><td class="highlight">60 phút</td><td class="highlight">50</td><td class="highlight">50</td><td style="color:var(--text-muted)">TN + Điền / 100% TN</td></tr>
+            <tr class="total"><td><strong>Tổng cộng</strong></td><td>—</td><td class="highlight">195</td><td class="highlight">150</td><td class="highlight">150</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="callout gold">
+      <strong>Phần III – Khoa học:</strong> Chọn 1 trong 4 tổ hợp (QĐ01–QĐ04), mỗi tổ hợp gồm 2 môn, mỗi môn 25 câu.<br/>
+      <strong>Phần III – Tiếng Anh (QĐ05):</strong> Thay thế toàn bộ phần Khoa học, 50 câu trắc nghiệm 100%.
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.8rem;text-transform:uppercase;letter-spacing:0.05em;">📊 Bộ mã bài thi Phần III</h3>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Mã bài</th><th>Tổ hợp môn</th><th class="center">Câu/môn</th><th>Ghi chú</th></tr></thead>
+        <tbody>
+          <tr><td style="font-family:monospace;color:var(--accent-red);font-weight:700">QĐ01</td><td>⚡ Vật lí – ⚗️ Hóa học</td><td class="highlight">25 + 25</td><td style="color:var(--text-muted)">Tự nhiên – có câu điền đáp án</td></tr>
+          <tr><td style="font-family:monospace;color:var(--accent-red);font-weight:700">QĐ02</td><td>⚗️ Hóa học – 🧬 Sinh học</td><td class="highlight">25 + 25</td><td style="color:var(--text-muted)">Tự nhiên – có câu điền đáp án</td></tr>
+          <tr><td style="font-family:monospace;color:var(--accent-red);font-weight:700">QĐ03</td><td>⚡ Vật lí – 🧬 Sinh học</td><td class="highlight">25 + 25</td><td style="color:var(--text-muted)">Tự nhiên – có câu điền đáp án</td></tr>
+          <tr><td style="font-family:monospace;color:var(--accent-red);font-weight:700">QĐ04</td><td>🏛️ Lịch sử – 🗺️ Địa lí</td><td class="highlight">25 + 25</td><td style="color:var(--text-muted)">Xã hội – 100% trắc nghiệm</td></tr>
+          <tr><td style="font-family:monospace;color:var(--accent-blue);font-weight:700">QĐ05</td><td>🌐 Tiếng Anh</td><td class="highlight">50</td><td style="color:var(--text-muted)">Thay thế toàn bộ phần Khoa học</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MỤC ĐÍCH & TÍNH CHẤT -->
+  <section class="section-wrapper" id="purpose">
+    <h2 class="section-title"><span class="section-icon">🎯</span> Mục Đích &amp; Tính Chất Kỳ Thi</h2>
+    <div class="callout">
+      <strong>QDA</strong> (Quality Defence Assessment) là kỳ thi <strong>đánh giá năng lực</strong> phục vụ tuyển sinh đại học, cao đẳng vào khối các trường Quân đội, do <strong>Bộ Quốc phòng Việt Nam</strong> tổ chức lần đầu tiên năm 2026. Kết quả QDA là một trong các căn cứ xét tuyển chính thức.
+    </div>
+    <div class="rules-grid">
+      <div class="rule-card"><div class="rule-icon">🎖️</div><div class="rule-title">Cơ quan tổ chức</div><div class="rule-desc">Ban Tuyển sinh Quân sự – Bộ Quốc phòng Việt Nam. Cổng thông tin: <strong>qda.edu.vn</strong> và <strong>bqp.vn</strong>.</div></div>
+      <div class="rule-card"><div class="rule-icon">🏫</div><div class="rule-title">Mục đích sử dụng</div><div class="rule-desc">Xét tuyển vào các trường đại học, cao đẳng thuộc khối Quân đội. Có thể kết hợp với điểm THPT Quốc gia hoặc học bạ.</div></div>
+      <div class="rule-card"><div class="rule-icon">💻</div><div class="rule-title">Hình thức thi</div><div class="rule-desc">Thi <strong>hoàn toàn trên máy tính</strong> tại phòng thi có kiểm soát. Kết quả chấm tự động, hiển thị ngay sau khi hoàn thành.</div></div>
+      <div class="rule-card"><div class="rule-icon">🔒</div><div class="rule-title">Tính bảo mật</div><div class="rule-desc">Không công bố đáp án chính thức. Không tổ chức phúc khảo. Đề thi bảo mật tuyệt đối theo quy định Bộ Quốc phòng.</div></div>
+      <div class="rule-card"><div class="rule-icon">📊</div><div class="rule-title">Chấm điểm tự động</div><div class="rule-desc">Phần mềm chấm theo thang 150 điểm. Kết quả hiển thị ngay trên màn hình sau khi hết thời gian hoặc nộp bài.</div></div>
+      <div class="rule-card"><div class="rule-icon">📅</div><div class="rule-title">Chu kỳ tổ chức</div><div class="rule-desc">Hàng năm, thường vào <strong>tuần thứ 3 tháng 6</strong>. Năm 2026: từ ngày <strong>19/6 đến 21/6/2026</strong>.</div></div>
+    </div>
+  </section>
+
+  <!-- ĐỐI TƯỢNG DỰ THI -->
+  <section class="section-wrapper" id="eligibility">
+    <h2 class="section-title"><span class="section-icon">📋</span> Đối Tượng &amp; Điều Kiện Dự Thi</h2>
+    <div class="callout green">
+      <strong>Điều kiện bắt buộc:</strong> Thí sinh phải trải qua vòng <strong>sơ tuyển quân sự</strong> và được kết luận <strong>đủ điều kiện</strong> trước khi được phép đăng ký dự thi QDA.
+    </div>
+    <div class="info-grid" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr));">
+      <div class="info-card" style="--card-glow:rgba(34,197,94,0.12);"><div class="card-icon">🎓</div><div class="card-title">Học vấn</div><div class="card-value">THPT / TĐ</div><div class="card-sub">Đang học lớp 12 hoặc đã tốt nghiệp THPT (hoặc tương đương) trong thời hạn quy định.</div></div>
+      <div class="info-card" style="--card-glow:rgba(220,38,38,0.12);"><div class="card-icon">⭐</div><div class="card-title">Sơ tuyển</div><div class="card-value">Đạt</div><div class="card-sub">Đã tham gia sơ tuyển và được Ban Tuyển sinh Quân sự địa phương kết luận đủ điều kiện.</div></div>
+      <div class="info-card" style="--card-glow:rgba(59,130,246,0.12);"><div class="card-icon">🛡️</div><div class="card-title">Tiêu chuẩn chính trị</div><div class="card-value">TT 05/2019</div><div class="card-sub">Đáp ứng Thông tư 05/2019/TT-BQP của Bộ Quốc phòng về tiêu chuẩn chính trị.</div></div>
+      <div class="info-card" style="--card-glow:rgba(245,158,11,0.12);"><div class="card-icon">⚠️</div><div class="card-title">Hạn chế</div><div class="card-value">Không vi phạm</div><div class="card-sub">Không trong thời gian bị cấm thi, không bị xử lý hình sự, không vi phạm kỷ luật thi cử.</div></div>
+    </div>
+    <div class="callout">
+      <strong>Đăng ký trực tuyến:</strong> tại cổng thông tin <strong>qda.edu.vn</strong><br/>
+      <strong>Thời gian đăng ký (2026):</strong> 08h00 ngày 11/5/2026 – 17h00 ngày 20/5/2026<br/>
+      <strong>Hotline:</strong> 0388 236 236 (giờ hành chính) | Email: info@qda.edu.vn
+    </div>
+  </section>
+
+  <!-- ĐỊA ĐIỂM -->
+  <section class="section-wrapper" id="venue">
+    <h2 class="section-title"><span class="section-icon">📍</span> Địa Điểm Tổ Chức Kỳ Thi</h2>
+    <div class="callout">
+      Năm 2026, kỳ thi được tổ chức tại <strong>3 hội đồng thi tập trung</strong> theo khu vực địa lí. Thí sinh bắt buộc đăng ký đúng khu vực <strong>nơi thường trú</strong> (hoặc địa bàn đóng quân đối với quân nhân).
+    </div>
+    <div class="venue-grid">
+      <div class="venue-card" style="--venue-color:linear-gradient(90deg,#ef4444,#dc2626);">
+        <div class="venue-region" style="background:rgba(220,38,38,0.12);color:var(--accent-red);">🔴 Miền Bắc</div>
+        <div class="venue-name">Học viện Kỹ thuật Quân sự</div>
+        <div class="venue-addr">📌 Phường Nghĩa Đô, Quận Cầu Giấy, TP. Hà Nội</div>
+      </div>
+      <div class="venue-card" style="--venue-color:linear-gradient(90deg,#f59e0b,#d97706);">
+        <div class="venue-region" style="background:rgba(245,158,11,0.12);color:var(--accent-gold);">🟡 Miền Trung</div>
+        <div class="venue-name">Trường Sĩ quan Thông tin</div>
+        <div class="venue-addr">📌 Phường Bắc Nha Trang, TP. Nha Trang, tỉnh Khánh Hòa</div>
+      </div>
+      <div class="venue-card" style="--venue-color:linear-gradient(90deg,#22c55e,#16a34a);">
+        <div class="venue-region" style="background:rgba(34,197,94,0.12);color:var(--accent-green);">🟢 Miền Nam</div>
+        <div class="venue-name">Trường Sĩ quan Lục quân 2</div>
+        <div class="venue-addr">📌 Phường Tam Phước, TP. Biên Hòa, tỉnh Đồng Nai</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LỊCH THI -->
+  <section class="section-wrapper" id="timeline">
+    <h2 class="section-title"><span class="section-icon">🗓️</span> Lịch Trình &amp; Thời Gian Tổ Chức</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-label">Tháng 3 – 4/2026</div>
+        <div class="tl-title">Sơ tuyển quân sự</div>
+        <div class="tl-desc">Ban Tuyển sinh Quân sự địa phương tổ chức sơ tuyển thể lực, phẩm chất chính trị và kết luận đủ/không đủ điều kiện dự thi.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--accent-gold);box-shadow:0 0 8px rgba(245,158,11,0.6);"></div>
+        <div class="tl-label">11/5 – 20/5/2026</div>
+        <div class="tl-title">Đăng ký dự thi</div>
+        <div class="tl-desc">Thí sinh đủ điều kiện đăng ký trực tuyến tại qda.edu.vn từ 08h00 ngày 11/5 đến 17h00 ngày 20/5/2026. Nộp lệ phí đăng ký trực tuyến.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--accent-green);box-shadow:0 0 8px rgba(34,197,94,0.6);"></div>
+        <div class="tl-label">Đầu tháng 6/2026</div>
+        <div class="tl-title">Công bố danh sách thí sinh</div>
+        <div class="tl-desc">Hệ thống công bố danh sách và hội đồng thi được phân công. Thí sinh kiểm tra thông tin cá nhân, số phòng thi.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--accent-red);box-shadow:0 0 14px rgba(220,38,38,0.8);width:14px;height:14px;left:-1.75rem;top:0.25rem;"></div>
+        <div class="tl-label">19/6 – 21/6/2026 ⭐ THI CHÍNH THỨC</div>
+        <div class="tl-title">Kỳ thi QDA 2026</div>
+        <div class="tl-desc">Thi tại 3 hội đồng thi trên toàn quốc. Tổng thời gian làm bài 195 phút (không kể hướng dẫn và kiểm tra thông tin). Kết quả hiển thị ngay sau khi nộp bài.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--accent-blue);box-shadow:0 0 8px rgba(59,130,246,0.6);"></div>
+        <div class="tl-label">Sau khi thi</div>
+        <div class="tl-title">Sử dụng kết quả xét tuyển</div>
+        <div class="tl-desc">Kết quả QDA được dùng xét tuyển vào các trường Quân đội. Điểm xét tuyển có thể kết hợp điểm học bạ hoặc điểm THPT Quốc gia.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHẦN I – TƯ DUY ĐỊNH LƯỢNG -->
+  <section class="section-wrapper" id="quant">
+    <h2 class="section-title"><span class="section-icon">🧮</span> Phần I – Tư Duy Định Lượng</h2>
+    <div class="part-header quant-part">
+      <div class="part-accent"></div>
+      <div class="part-body">
+        <h2>Toán học &amp; Xử lý Số liệu</h2>
+        <p>Đánh giá năng lực tư duy logic, lập luận toán học, khả năng xử lý dữ liệu số, mô hình hóa và giải quyết vấn đề trong tình huống thực tiễn.</p>
+        <div class="part-meta">
+          <span class="meta-tag">⏱ 80 phút</span><span class="meta-tag">📋 50 câu</span><span class="meta-tag">🏆 50 điểm</span><span class="meta-tag">≈ 1.6 phút/câu</span><span class="meta-tag">35 TN + 15 điền đáp án</span>
+        </div>
+      </div>
+    </div>
+    <div class="info-grid" style="grid-template-columns:repeat(3,1fr);">
+      <div class="info-card" style="--card-glow:rgba(220,38,38,0.12);"><div class="card-icon">✅</div><div class="card-title">Trắc nghiệm 4 lựa chọn</div><div class="card-value">35 câu</div><div class="card-sub">Chọn 1 đáp án đúng trong A, B, C, D</div></div>
+      <div class="info-card" style="--card-glow:rgba(245,158,11,0.12);"><div class="card-icon">✏️</div><div class="card-title">Điền đáp án</div><div class="card-value">15 câu</div><div class="card-sub">Nhập kết quả trực tiếp trên máy tính</div></div>
+      <div class="info-card" style="--card-glow:rgba(34,197,94,0.12);"><div class="card-icon">📊</div><div class="card-title">Tỷ lệ dạng câu</div><div class="card-value">70% / 30%</div><div class="card-sub">TN chiếm 70%, điền đáp án 30%</div></div>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Ma trận nội dung đề xuất</h3>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Nhóm kiến thức &amp; năng lực</th><th class="center">Số câu</th></tr></thead>
+        <tbody>
+          <tr><td>Số học, mệnh đề, tập hợp &amp; biểu thức đại số</td><td class="highlight">5</td></tr>
+          <tr><td>Đại số, hàm số, phương trình, bất phương trình, lượng giác, mũ – logarit, dãy số</td><td class="highlight">12</td></tr>
+          <tr><td>Giới hạn, đạo hàm, nguyên hàm &amp; tích phân</td><td class="highlight">8</td></tr>
+          <tr><td>Hình học phẳng, hình học không gian &amp; đo lường</td><td class="highlight">9</td></tr>
+          <tr><td>Đại số tổ hợp, xác suất &amp; thống kê</td><td class="highlight">7</td></tr>
+          <tr><td>Phân tích bảng số liệu, biểu đồ &amp; dữ liệu</td><td class="highlight">5</td></tr>
+          <tr><td>Tổng hợp, mô hình hóa &amp; tư duy toán học thực tiễn</td><td class="highlight">4</td></tr>
+          <tr class="total"><td><strong>Tổng</strong></td><td class="highlight"><strong>50</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin:1.25rem 0 0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Tỷ lệ độ khó</h3>
+    <div class="diff-chart">
+      <div class="diff-bar lv1"><span>Cấp 1</span><span>20% · 10 câu</span></div>
+      <div class="diff-bar lv2"><span>Cấp 2</span><span>60% · 30 câu</span></div>
+      <div class="diff-bar lv3"><span>Cấp 3</span><span>20% · 10 câu</span></div>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin:1.25rem 0 0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Nhóm năng lực cần đánh giá</h3>
+    <div class="ability-bar-row"><div class="ability-label">Thực hiện phép tính &amp; biến đổi toán học</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Nhận diện quan hệ giữa các đại lượng</div><div class="ability-track"><div class="ability-fill" style="width:12%"></div></div><div class="ability-count">6</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Lập luận logic &amp; suy luận toán học</div><div class="ability-track"><div class="ability-fill" style="width:14%"></div></div><div class="ability-count">7</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Mô hình hóa tình huống thực tế</div><div class="ability-track"><div class="ability-fill" style="width:14%"></div></div><div class="ability-count">7</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Giải quyết vấn đề toán học</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Phân tích bảng, biểu đồ &amp; số liệu</div><div class="ability-track"><div class="ability-fill" style="width:14%"></div></div><div class="ability-count">7</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Suy luận tổng hợp &amp; lựa chọn phương án</div><div class="ability-track"><div class="ability-fill" style="width:14%"></div></div><div class="ability-count">7</div></div>
+  </section>
+
+  <!-- PHẦN II – TƯ DUY ĐỊNH TÍNH -->
+  <section class="section-wrapper" id="qual">
+    <h2 class="section-title"><span class="section-icon">📖</span> Phần II – Tư Duy Định Tính</h2>
+    <div class="part-header qual-part">
+      <div class="part-accent"></div>
+      <div class="part-body">
+        <h2>Văn học – Ngôn ngữ</h2>
+        <p>Đánh giá năng lực đọc hiểu, tư duy ngôn ngữ, lập luận và giao tiếp. Ngữ liệu đa dạng: văn học, ngôn ngữ, văn hóa, xã hội, lịch sử, địa lí, nghệ thuật.</p>
+        <div class="part-meta">
+          <span class="meta-tag">⏱ 55 phút</span><span class="meta-tag">📋 50 câu</span><span class="meta-tag">🏆 50 điểm</span><span class="meta-tag">≈ 1.1 phút/câu</span><span class="meta-tag">100% trắc nghiệm</span>
+        </div>
+      </div>
+    </div>
+    <div class="info-grid">
+      <div class="info-card" style="--card-glow:rgba(245,158,11,0.12);"><div class="card-icon">📝</div><div class="card-title">Câu hỏi đơn</div><div class="card-value">25 câu</div><div class="card-sub">Độc lập, không theo chùm</div></div>
+      <div class="info-card" style="--card-glow:rgba(245,158,11,0.12);"><div class="card-icon">📦</div><div class="card-title">Chùm câu hỏi</div><div class="card-value">5 chùm</div><div class="card-sub">Mỗi chùm 5 câu = 25 câu tổng</div></div>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Cơ cấu ngữ liệu chùm đề xuất</h3>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Loại ngữ liệu</th><th class="center">Số chùm</th><th class="center">Số câu</th></tr></thead>
+        <tbody>
+          <tr><td>📄 Văn bản thông tin hoặc khoa học phổ thông</td><td class="highlight">1</td><td class="highlight">5</td></tr>
+          <tr><td>📰 Văn bản nghị luận, báo chí hoặc xã hội</td><td class="highlight">1</td><td class="highlight">5</td></tr>
+          <tr><td>🎭 Văn bản văn học (thơ, truyện, kịch)</td><td class="highlight">1</td><td class="highlight">5</td></tr>
+          <tr><td>🏛️ Văn bản văn hóa, lịch sử hoặc nghệ thuật</td><td class="highlight">1</td><td class="highlight">5</td></tr>
+          <tr><td>📊 Văn bản tổng hợp, đa phương thức hoặc có dữ liệu</td><td class="highlight">1</td><td class="highlight">5</td></tr>
+          <tr class="total"><td><strong>Tổng</strong></td><td class="highlight"><strong>5</strong></td><td class="highlight"><strong>25</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin:1.25rem 0 0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Nhóm năng lực cần đo</h3>
+    <div class="ability-bar-row"><div class="ability-label">Xác định thông tin trực tiếp</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Hiểu từ ngữ, câu &amp; chi tiết trong ngữ cảnh</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Xác định chủ đề, ý chính &amp; mục đích</div><div class="ability-track"><div class="ability-fill" style="width:12%"></div></div><div class="ability-count">6</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Phân tích cấu trúc &amp; lập luận</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Suy luận từ văn bản</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Phân tích, đánh giá ngôn ngữ &amp; văn học</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">So sánh, liên hệ &amp; tổng hợp thông tin</div><div class="ability-track"><div class="ability-fill" style="width:8%"></div></div><div class="ability-count">4</div></div>
+  </section>
+
+  <!-- PHẦN III – KHOA HỌC -->
+  <section class="section-wrapper" id="sci">
+    <h2 class="section-title"><span class="section-icon">🔬</span> Phần III – Khoa học (QĐ01–QĐ04)</h2>
+    <div class="part-header sci-part">
+      <div class="part-accent"></div>
+      <div class="part-body">
+        <h2>Khoa học – Chọn 1 trong 4 tổ hợp</h2>
+        <p>Thí sinh chọn <strong style="color:var(--accent-green)">1 tổ hợp gồm 2 môn</strong>. Mỗi môn có 25 câu, kết hợp câu đơn, chùm câu hỏi và tối thiểu 1 câu điền đáp án (đối với môn tự nhiên).</p>
+        <div class="part-meta">
+          <span class="meta-tag">⏱ 60 phút</span><span class="meta-tag">📋 50 câu</span><span class="meta-tag">🏆 50 điểm</span><span class="meta-tag">1/4 tổ hợp môn</span><span class="meta-tag">TN + Điền đáp án</span>
+        </div>
+      </div>
+    </div>
+    <div class="callout green">
+      <strong>Cấu trúc 25 câu/môn:</strong> Gồm câu hỏi đơn và 1–3 chùm câu hỏi (1 ngữ cảnh + 3 câu/chùm). Vật lí, Hóa học, Sinh học có <strong>tối thiểu 1 câu điền đáp án</strong>. Lịch sử, Địa lí: <strong>100% trắc nghiệm</strong>.
+    </div>
+    <div class="tab-nav">
+      <button class="tab-btn active" onclick="switchTab(this,'qd01')">QĐ01: ⚡ Vật lí – ⚗️ Hóa học</button>
+      <button class="tab-btn" onclick="switchTab(this,'qd02')">QĐ02: ⚗️ Hóa học – 🧬 Sinh học</button>
+      <button class="tab-btn" onclick="switchTab(this,'qd03')">QĐ03: ⚡ Vật lí – 🧬 Sinh học</button>
+      <button class="tab-btn" onclick="switchTab(this,'qd04')">QĐ04: 🏛️ Lịch sử – 🗺️ Địa lí</button>
+    </div>
+    <div class="tab-panel active" id="tab-qd01">
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-green);margin-bottom:0.75rem;">⚡ Phạm vi Vật lí (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Động học &amp; động lực học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Công, năng lượng &amp; công suất</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Động lượng &amp; va chạm</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Chuyển động tròn &amp; hấp dẫn</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Biến dạng của vật rắn</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Dao động &amp; sóng cơ</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Điện &amp; từ trường</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Vật lí nhiệt &amp; khí lí tưởng</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Hạt nhân &amp; phóng xạ</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-gold);margin:1rem 0 0.75rem;">⚗️ Phạm vi Hóa học (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Bảng tuần hoàn &amp; liên kết hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Năng lượng hóa học &amp; động hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Điện hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hóa học vô cơ &amp; kim loại</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hydrocarbon</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Dẫn xuất halogen, alcohol &amp; phenol</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hợp chất carbonyl</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Ester, lipid &amp; carbohydrate</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hợp chất chứa nitrogen</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Polymer &amp; vật liệu</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+    </div>
+    <div class="tab-panel" id="tab-qd02">
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-gold);margin-bottom:0.75rem;">⚗️ Hóa học (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Bảng tuần hoàn &amp; liên kết hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Năng lượng &amp; động hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Điện hóa học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hóa vô cơ &amp; kim loại</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Hóa hữu cơ tổng hợp</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-gold)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-green);margin:1rem 0 0.75rem;">🧬 Sinh học (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Các cấp độ tổ chức sống</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Sinh học tế bào</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Vi sinh vật &amp; virus</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Trao đổi chất &amp; năng lượng</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Di truyền học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Tiến hóa &amp; Sinh thái học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+    </div>
+    <div class="tab-panel" id="tab-qd03">
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-green);margin-bottom:0.75rem;">⚡ Vật lí (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Động học &amp; động lực học</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Công, năng lượng &amp; công suất</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Dao động &amp; sóng cơ</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Điện &amp; từ trường</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Vật lí nhiệt &amp; hạt nhân</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-green)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-blue);margin:1rem 0 0.75rem;">🧬 Sinh học (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Sinh học tế bào &amp; phân tử</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Trao đổi chất &amp; năng lượng</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Di truyền học &amp; biến dị</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Tiến hóa</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Sinh thái học &amp; môi trường</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-blue)"></span>Thí nghiệm &amp; thực hành</span>
+      </div>
+    </div>
+    <div class="tab-panel" id="tab-qd04">
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-red);margin-bottom:0.75rem;">🏛️ Lịch sử (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Lịch sử thế giới cận đại &amp; hiện đại</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Lịch sử Đông Nam Á</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Lịch sử Việt Nam cận đại &amp; hiện đại</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Các giai đoạn phát triển lịch sử VN</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Danh nhân &amp; sự kiện lịch sử quân sự</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-red)"></span>Hội nhập quốc tế của Việt Nam</span>
+      </div>
+      <h3 style="font-size:0.9rem;font-weight:700;color:var(--accent-orange);margin:1rem 0 0.75rem;">🗺️ Địa lí (25 câu)</h3>
+      <div class="topic-grid">
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Địa lí đại cương</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Địa lí kinh tế – xã hội thế giới</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Địa lí tự nhiên Việt Nam</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Dân cư &amp; lao động</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Chuyển dịch cơ cấu kinh tế</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Các ngành kinh tế</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Các vùng kinh tế Việt Nam</span>
+        <span class="topic-pill"><span class="dot" style="--dot-color:var(--accent-orange)"></span>Bản đồ, Atlat &amp; dữ liệu địa lí</span>
+      </div>
+      <div class="callout">Lịch sử và Địa lí <strong>không có câu điền đáp án</strong> – 100% trắc nghiệm 4 lựa chọn.</div>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin:1.5rem 0 0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Nhóm năng lực cần đánh giá</h3>
+    <div class="ability-bar-row"><div class="ability-label">Nhận biết &amp; khai thác dữ kiện khoa học</div><div class="ability-track"><div class="ability-fill" style="width:20%"></div></div><div class="ability-count">10</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Vận dụng khái niệm, quy luật hoặc sự kiện</div><div class="ability-track"><div class="ability-fill" style="width:20%"></div></div><div class="ability-count">10</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Phân tích bảng, biểu đồ, bản đồ &amp; tư liệu</div><div class="ability-track"><div class="ability-fill" style="width:16%"></div></div><div class="ability-count">8</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Đánh giá thí nghiệm hoặc phương pháp nghiên cứu</div><div class="ability-track"><div class="ability-fill" style="width:12%"></div></div><div class="ability-count">6</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Phân tích nguyên nhân – kết quả</div><div class="ability-track"><div class="ability-fill" style="width:12%"></div></div><div class="ability-count">6</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Suy luận &amp; dự đoán</div><div class="ability-track"><div class="ability-fill" style="width:10%"></div></div><div class="ability-count">5</div></div>
+    <div class="ability-bar-row"><div class="ability-label">Giải quyết tình huống tổng hợp</div><div class="ability-track"><div class="ability-fill" style="width:10%"></div></div><div class="ability-count">5</div></div>
+  </section>
+
+  <!-- PHẦN III – TIẾNG ANH -->
+  <section class="section-wrapper" id="english">
+    <h2 class="section-title"><span class="section-icon">🌐</span> Phần III – Tiếng Anh (QĐ05)</h2>
+    <div class="part-header eng-part">
+      <div class="part-accent"></div>
+      <div class="part-body">
+        <h2>Tiếng Anh (QĐ05) – Thay thế Khoa học</h2>
+        <p>Phương án thay thế toàn bộ phần Khoa học. 100% câu hỏi trắc nghiệm 4 lựa chọn. Không có câu điền đáp án.</p>
+        <div class="part-meta">
+          <span class="meta-tag">⏱ 60 phút</span><span class="meta-tag">📋 50 câu</span><span class="meta-tag">🏆 50 điểm</span><span class="meta-tag">100% trắc nghiệm</span><span class="meta-tag">35 câu đơn + 3 chùm×5</span>
+        </div>
+      </div>
+    </div>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Nhóm nội dung</th><th class="center">Số câu</th><th>Mô tả</th></tr></thead>
+        <tbody>
+          <tr><td>📚 Từ vựng &amp; ngữ pháp</td><td class="highlight">~20</td><td style="color:var(--text-muted)">Từ vựng ngữ cảnh, cấu trúc ngữ pháp, diễn đạt viết</td></tr>
+          <tr><td>✍️ Hình thức diễn đạt trong văn bản viết</td><td class="highlight">~15</td><td style="color:var(--text-muted)">Lỗi dùng từ, sắp xếp câu, mạch lạc văn bản</td></tr>
+          <tr><td>📖 Đọc hiểu văn bản (3 chùm × 5 câu)</td><td class="highlight">15</td><td style="color:var(--text-muted)">Ý chính, chi tiết, suy luận, thái độ tác giả</td></tr>
+          <tr class="total"><td><strong>Tổng</strong></td><td class="highlight"><strong>50</strong></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin:1.25rem 0 0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Yêu cầu câu đọc hiểu</h3>
+    <ul class="bullet-list" style="margin-bottom:1.5rem;">
+      <li>Xác định ý chính và chủ đề của văn bản</li>
+      <li>Tìm thông tin chi tiết trong văn bản</li>
+      <li>Xác định cấu trúc &amp; tổ chức văn bản</li>
+      <li>Hiểu mục đích, thái độ &amp; quan điểm của tác giả</li>
+      <li>Xác định nghĩa của từ/cụm từ trong ngữ cảnh</li>
+      <li>Suy luận từ thông tin trong văn bản</li>
+      <li>Xử lý tình huống ngôn ngữ thực tế</li>
+    </ul>
+  </section>
+
+  <!-- MA TRẬN CHUNG -->
+  <section class="section-wrapper" id="matrix">
+    <h2 class="section-title"><span class="section-icon">📊</span> Ma Trận Chung Toàn Bài</h2>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Phần thi</th><th class="center lvl1">Cấp 1 – Nhận biết</th><th class="center lvl2">Cấp 2 – Vận dụng</th><th class="center lvl3">Cấp 3 – Tổng hợp</th><th class="center">Tổng</th></tr></thead>
+        <tbody>
+          <tr><td>🧮 Tư duy Định lượng</td><td class="highlight lvl1">10</td><td class="highlight lvl2">30</td><td class="highlight lvl3">10</td><td class="highlight">50</td></tr>
+          <tr><td>📖 Tư duy Định tính</td><td class="highlight lvl1">10</td><td class="highlight lvl2">30</td><td class="highlight lvl3">10</td><td class="highlight">50</td></tr>
+          <tr><td>🔬 Khoa học / 🌐 Tiếng Anh</td><td class="highlight lvl1">10</td><td class="highlight lvl2">30</td><td class="highlight lvl3">10</td><td class="highlight">50</td></tr>
+          <tr class="total"><td><strong>Tổng</strong></td><td class="highlight lvl1"><strong>30</strong></td><td class="highlight lvl2"><strong>90</strong></td><td class="highlight lvl3"><strong>30</strong></td><td class="highlight"><strong>150</strong></td></tr>
+          <tr class="total"><td><strong>Tỷ lệ</strong></td><td class="highlight lvl1"><strong>20%</strong></td><td class="highlight lvl2"><strong>60%</strong></td><td class="highlight lvl3"><strong>20%</strong></td><td class="highlight"><strong>100%</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- TÍNH ĐIỂM -->
+  <section class="section-wrapper" id="scoring">
+    <h2 class="section-title"><span class="section-icon">🏆</span> Cách Tính Điểm &amp; Lưu Ý Quan Trọng</h2>
+    <div class="info-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));">
+      <div class="info-card" style="--card-glow:rgba(220,38,38,0.12);"><div class="card-icon">📊</div><div class="card-title">Thang điểm tối đa</div><div class="card-value">150 điểm</div><div class="card-sub">3 phần × 50 điểm/phần</div></div>
+      <div class="info-card" style="--card-glow:rgba(34,197,94,0.12);"><div class="card-icon">✅</div><div class="card-title">Câu trả lời đúng</div><div class="card-value">1 điểm</div><div class="card-sub">Không phân biệt TN hay điền đáp án</div></div>
+      <div class="info-card" style="--card-glow:rgba(239,68,68,0.12);"><div class="card-icon">❌</div><div class="card-title">Câu sai / bỏ trống</div><div class="card-value">0 điểm</div><div class="card-sub">Không trừ điểm âm</div></div>
+      <div class="info-card" style="--card-glow:rgba(59,130,246,0.12);"><div class="card-icon">⚡</div><div class="card-title">Kết quả</div><div class="card-value">Ngay lập tức</div><div class="card-sub">Hiển thị ngay sau khi nộp bài</div></div>
+    </div>
+    <div class="callout">
+      <strong>⭐ Không phúc khảo:</strong> Kỳ thi QDA không tổ chức phúc khảo và không công bố đáp án chính thức.<br/>
+      <strong>⭐ Không mang vật dụng:</strong> Thi trên máy tính, không dùng máy tính cầm tay, không tài liệu.<br/>
+      <strong>⭐ Nghiêm cấm gian lận:</strong> Vi phạm sẽ bị hủy kết quả và xử lý theo quy định Bộ Quốc phòng.
+    </div>
+    <h3 style="font-size:0.9rem;font-weight:700;color:var(--text-secondary);margin-bottom:0.8rem;text-transform:uppercase;letter-spacing:0.05em;">Phân bố điểm tham khảo</h3>
+    <div class="score-band-row"><div class="score-label">Xuất sắc (135–150)</div><div class="score-track"><div class="score-fill" style="width:90%;background:linear-gradient(90deg,#ef4444,#dc2626)"></div></div><div class="score-val">90%+</div></div>
+    <div class="score-band-row"><div class="score-label">Giỏi (120–134)</div><div class="score-track"><div class="score-fill" style="width:80%;background:linear-gradient(90deg,#f97316,#ea580c)"></div></div><div class="score-val">80%+</div></div>
+    <div class="score-band-row"><div class="score-label">Khá (100–119)</div><div class="score-track"><div class="score-fill" style="width:67%;background:linear-gradient(90deg,#f59e0b,#d97706)"></div></div><div class="score-val">67%+</div></div>
+    <div class="score-band-row"><div class="score-label">Trung bình (75–99)</div><div class="score-track"><div class="score-fill" style="width:50%;background:linear-gradient(90deg,#22c55e,#16a34a)"></div></div><div class="score-val">50%+</div></div>
+    <div class="score-band-row"><div class="score-label">Yếu (dưới 75)</div><div class="score-track"><div class="score-fill" style="width:25%;background:linear-gradient(90deg,#94a3b8,#64748b)"></div></div><div class="score-val">&lt;50%</div></div>
+  </section>
+
+  <!-- SO SÁNH QDA vs HSA -->
+  <section class="section-wrapper" id="compare">
+    <h2 class="section-title"><span class="section-icon">⚖️</span> So Sánh QDA và HSA</h2>
+    <div class="data-table-wrap">
+      <table>
+        <thead><tr><th>Tiêu chí</th><th style="color:var(--accent-red)">⭐ QDA – Quân đội</th><th style="color:#4fc3f7">🎓 HSA – ĐHQG Hà Nội</th></tr></thead>
+        <tbody>
+          <tr><td>Cơ quan tổ chức</td><td style="color:var(--text-secondary)">Bộ Quốc phòng</td><td style="color:var(--text-secondary)">Đại học Quốc gia Hà Nội</td></tr>
+          <tr><td>Tổng thời gian</td><td class="highlight">195 phút</td><td class="highlight">195 phút</td></tr>
+          <tr><td>Tổng số câu</td><td class="highlight">150 câu</td><td class="highlight">150 câu</td></tr>
+          <tr><td>Thang điểm</td><td class="highlight">150 điểm</td><td class="highlight">150 điểm</td></tr>
+          <tr><td>Phần I (Định lượng)</td><td style="color:var(--text-secondary)">Tư duy Định lượng – 80 phút</td><td style="color:var(--text-secondary)">Toán học &amp; Xử lí số liệu – 75 phút</td></tr>
+          <tr><td>Phần II (Định tính)</td><td style="color:var(--text-secondary)">Tư duy Định tính – 55 phút</td><td style="color:var(--text-secondary)">Ngôn ngữ – Văn học – 60 phút</td></tr>
+          <tr><td>Phần III (Lựa chọn)</td><td style="color:var(--text-secondary)">Khoa học (1/4 tổ hợp 2 môn) hoặc Tiếng Anh</td><td style="color:var(--text-secondary)">Khoa học (3/5 chủ đề) hoặc Tiếng Anh</td></tr>
+          <tr><td>Hình thức thi</td><td class="highlight">100% Máy tính</td><td class="highlight">100% Máy tính</td></tr>
+          <tr><td>Mục đích</td><td style="color:var(--text-secondary)">Xét tuyển trường Quân đội</td><td style="color:var(--text-secondary)">Xét tuyển Đại học, Cao đẳng</td></tr>
+          <tr><td>Phúc khảo</td><td style="color:var(--accent-red)">Không</td><td style="color:var(--text-secondary)">Không</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>📄 Tài liệu tổng hợp thông tin <strong>Kỳ thi QDA 2026</strong> – Bộ Quốc phòng Việt Nam</p>
+  <p style="margin-top:0.4rem;">Thông tin chính thức: <strong>qda.edu.vn</strong> · <strong>bqp.vn</strong> · Hotline: <strong>0388 236 236</strong></p>
+</footer>
+
+<script>
+  function switchTab(btn, id) {
+    btn.closest('.tab-nav').querySelectorAll('.tab-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    var section = btn.closest('section');
+    section.querySelectorAll('.tab-panel').forEach(function(p){ p.classList.remove('active'); });
+    section.querySelector('#tab-' + id).classList.add('active');
+  }
+</script>
+</body>
+</html>
